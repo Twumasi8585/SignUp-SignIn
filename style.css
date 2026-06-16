@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    
+    background-image: linear-gradient(rgba(0,5,11,0.9),rgba(0,5,11,0.9)), url(Background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;   
+    min-height: 100vh;
+    
+}
+
+.container{
+    width: 100%;
+    position: absolute;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   top: 20%;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 90%;
+    max-width: 800px;
+    background: #f4f9fd;
+    box-shadow: 10px 15px 25px rgba(0,0,0,0.5);
+   
+}
+
+.left{
+    padding: 100px;
+    background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url(Farm\ 1.jpg);
+    flex-basis: 50%;
+    flex-grow: 1;
+    color: #fff;
+    text-align: center;
+    
+    
+}
+
+.left h1{
+    color: rgb(103, 214, 112);
+   
+}
+
+.left h6{
+    font-size: 15px;
+    color: rgb(103, 214, 112);
+}
+
+.left p{
+    margin: 20px 0;
+    color: #ffff;
+}
+
+
+.right{
+    padding: 50px;
+    flex-basis: 50%;
+    flex-grow: 1;
+    text-align: center;
+
+}
+
+.right h2{
+    margin-top: -20px;
+    color: rgb(103, 214, 112);
+    margin-bottom: 30px;
+}
+
+.right p{
+    color: rgb(103, 214, 112);
+    margin-top: 10px;
+}
+
+.form{
+    position: relative;
+    margin-bottom: 28px;
+    max-height: 70px;
+    transition: max-height 0.5s;
+    overflow: hidden;
+    
+    
+}
+
+.form input{
+   width: 100%;
+   padding: 10px 5px;
+   font-size: 15px;
+   border: 2px solid #999999;
+   border-radius: 5px;
+   outline: none;
+   background: rgba(255,255,255,0.04);
+   transition: 0.35s ease;
+
+
+}
+
+/*.form label{
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    pointer-events: none;
+    transition: 0.35s ease;
+    font-size: 1rem;
+}*/
+
+/*.form input:focus,
+.form input:valid{
+    border-color: rgb(103, 214, 112);
+}*/
+
+
+
+/*.form input:focus +label,
+.form input:valid +label{
+    top: -10px;
+    left: 16px;
+    font-size: 0.85rem;
+    color: rgb(103, 214, 112);
+}*/
+
+
+
+/*input{
+   width: 100%;
+   background: transparent;
+   border: 0;
+   outline: 0;
+   padding: 18px 15px; 
+}*/
+
+/*.input i{
+    margin-left: 15px;
+    color: #999;
+}*/
+
+.btnbutton{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btnbutton button{
+    flex-basis: 48%;
+    background: rgb(103, 214, 112);
+    color: #fff;
+    height: 40px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    transition: background 1s;
+    margin-top: 50px;
+    
+}
+
+.btnbutton button:hover{
+    border-bottom-left-radius: 20px;
+}
+
+
+
+.btnbutton button.Disable{
+    background: #eaeaea;
+    color: #555;
+}
+
+
+
+
+/*.Sub-Button button{
+   margin-top: 50px;
+   outline: none;
+   border: none;
+   width: 200px;
+   height: 35px;
+   background-color: rgb(103, 214, 112);
+   color: #fff;
+   border-radius: 5px;
+}
+
+.Sub-Button button:hover{
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}*/
+
+
+a{
+    text-decoration: none;
+    color: #999999;
+
+}
+
+.input2{
+    
+    color: #fff;
+    margin-top: -20px;
+    margin-left: -150px;
+    font-size: 12px;
+    
+}
+
+
+
